@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Safar Tourism App - Cost Calculator</title>
+    <style>
+        body { min-height: 100vh; margin: 0; padding-left: 48px; }
+        footer {
+            position: fixed;
+            bottom: 50px;
+            left: 0;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+        footer p { margin: 0; padding-left: 48px; }
+    </style>
+</head>
+<body>
+    <h2>Safar Tourism App - Package Cost Calculator</h2>
+    <form action="calculate" method="post">
+        <p>
+            <label>Customer Name:</label><br>
+            <input type="text" name="customerName" required>
+        </p>
+        <p>
+            <label>Tour Package:</label><br>
+            <select name="tourPackage" required>
+                <option value="beach">Beach Tour - Rs. 5000 per person</option>
+                <option value="mountain">Mountain Tour - Rs. 7000 per person</option>
+                <option value="city">City Tour - Rs. 4000 per person</option>
+                <option value="adventure">Adventure Tour - Rs. 9000 per person</option>
+            </select>
+        </p>
+        <p>
+            <label>Number of Travelers:</label><br>
+            <input type="number" name="travelers" min="1" required>
+        </p>
+        <p>
+            <input type="submit" value="Calculate Total Cost">
+        </p>
+    </form>
+    <footer>
+        <p>&copy; SAFAR TOURISM APP &middot; 24071A05K3</p>
+    </footer>
+</body>
+</html>

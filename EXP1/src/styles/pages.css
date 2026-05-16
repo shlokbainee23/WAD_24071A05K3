@@ -1,0 +1,123 @@
+/* Packages page */
+.packages-page {
+  width: 100%;
+}
+
+.packages-section {
+  gap: 14px;
+  width: 100%;
+}
+
+.packages-header {
+  flex-shrink: 0;
+  width: 100%;
+  text-align: left;
+}
+
+.packages-header h1 {
+  margin: 0 0 4px 0;
+  font-size: 1.35rem;
+  color: #2c5f6f;
+  line-height: 1.2;
+}
+
+.packages-subtitle {
+  margin: 0;
+  font-size: 0.88rem;
+  color: #666;
+  line-height: 1.4;
+}
+
+.packages-grid {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  display: grid;
+  gap: 16px;
+  padding: 0;
+  overflow: hidden;
+  align-content: start;
+  align-items: stretch;
+}
+
+.packages-grid--home {
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 1fr;
+}
+
+.packages-grid--all {
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+}
+
+/* Grid cards — equal height, buttons aligned */
+.packages-grid--all .package-card--grid {
+  height: 100%;
+}
+
+.packages-grid--all .package-card--grid .package-card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: left;
+  flex: 1;
+  padding: 12px 14px 14px;
+}
+
+.packages-grid--all .package-card--grid .package-card-image {
+  height: 100px;
+  width: 100%;
+}
+
+.packages-grid--all .package-card--grid .package-card-title,
+.packages-grid--all .package-card--grid .package-card-destination,
+.packages-grid--all .package-card--grid .package-card-duration,
+.packages-grid--all .package-card--grid .package-card-description {
+  width: 100%;
+  text-align: left;
+}
+
+.packages-grid--all .package-card--grid .package-card-description {
+  flex: 1;
+  -webkit-line-clamp: 2;
+  min-height: 2.5em;
+}
+
+.packages-grid--all .package-card--grid .package-card-price {
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.packages-grid--all .package-card--grid .btn {
+  margin-top: 8px;
+  width: 100%;
+  text-align: center;
+  display: block;
+  box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+  .packages-grid--all {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(4, minmax(0, 1fr));
+  }
+
+  .packages-grid--home {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .packages-grid,
+  .packages-grid--all {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    align-content: start;
+    overflow-y: auto;
+  }
+
+  .packages-grid--all .package-card--grid {
+    height: auto;
+  }
+}

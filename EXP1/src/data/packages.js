@@ -1,0 +1,78 @@
+import { IMAGES } from './images';
+
+export const tourPackages = [
+  {
+    id: 1,
+    title: 'Beach Tour',
+    destination: 'Goa, India',
+    duration: '5 Days / 4 Nights',
+    price: 12999,
+    description: 'Golden beaches, water sports, and coastal nightlife.',
+    image: IMAGES.beach,
+  },
+  {
+    id: 2,
+    title: 'Mountain Tour',
+    destination: 'Manali, India',
+    duration: '6 Days / 5 Nights',
+    price: 15999,
+    description: 'Snow peaks, trekking trails, and scenic valley views.',
+    image: IMAGES.mountain,
+  },
+  {
+    id: 3,
+    title: 'City Tour',
+    destination: 'Jaipur, India',
+    duration: '4 Days / 3 Nights',
+    price: 9999,
+    description: 'Palaces, forts, bazaars, and royal Rajasthan culture.',
+    image: IMAGES.city,
+  },
+  {
+    id: 4,
+    title: 'Adventure Tour',
+    destination: 'Rishikesh, India',
+    duration: '3 Days / 2 Nights',
+    price: 8999,
+    description: 'River rafting, camping, and yoga by the Ganges.',
+    image: IMAGES.adventure,
+  },
+  {
+    id: 5,
+    title: 'Wildlife Safari',
+    destination: 'Jim Corbett, India',
+    duration: '4 Days / 3 Nights',
+    price: 11499,
+    description: 'Jeep safari, forest stays, and tiger reserve visits.',
+    image: IMAGES.wildlife,
+  },
+  {
+    id: 6,
+    title: 'Backwaters Tour',
+    destination: 'Kerala, India',
+    duration: '5 Days / 4 Nights',
+    price: 13999,
+    description: 'Houseboat cruise, coconut groves, and calm lagoons.',
+    image: IMAGES.backwaters,
+  },
+  {
+    id: 7,
+    title: 'Desert Safari',
+    destination: 'Jaisalmer, India',
+    duration: '3 Days / 2 Nights',
+    price: 10999,
+    description: 'Camel rides, desert camps, and golden sand dunes.',
+    image: IMAGES.desert,
+  },
+  {
+    id: 8,
+    title: 'Hill Station Tour',
+    destination: 'Ooty, India',
+    duration: '4 Days / 3 Nights',
+    price: 9499,
+    description: 'Tea gardens, toy train ride, and cool hill weather.',
+    image: IMAGES.hillStation,
+  },
+];
+
+export const featuredPackages = tourPackages.slice(0, 3);

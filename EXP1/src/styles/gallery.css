@@ -1,0 +1,61 @@
+.gallery-page .section {
+  gap: 12px;
+}
+
+.gallery-grid {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 20px;
+  padding: 8px 4px;
+  overflow: hidden;
+  align-content: center;
+}
+
+.gallery-item {
+  background-color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e0eef3;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  box-shadow: 0 2px 8px rgba(44, 95, 111, 0.1);
+}
+
+.gallery-item img {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  object-fit: cover;
+  background-color: #d4eaf2;
+}
+
+.gallery-item figcaption {
+  padding: 10px 12px;
+  text-align: center;
+  font-weight: 600;
+  color: #2c5f6f;
+  font-size: 0.85rem;
+  background: #fff;
+  flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 14px;
+    align-content: start;
+  }
+}

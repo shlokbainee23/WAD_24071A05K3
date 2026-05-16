@@ -1,0 +1,108 @@
+.form-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.form-card {
+  background-color: #fff;
+  border: 1px solid #e0eef3;
+  border-radius: 10px;
+  padding: 20px;
+  width: 100%;
+  max-width: 400px;
+  max-height: 100%;
+  overflow: hidden;
+}
+
+.form-card h1 {
+  color: #2c5f6f;
+  margin-bottom: 8px;
+}
+
+.form-subtitle {
+  color: #666;
+  margin-bottom: 12px;
+  font-size: 0.85rem;
+}
+
+.auth-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.auth-tab {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #c8dce4;
+  border-radius: 6px;
+  background: #f5f8fa;
+  color: #555;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.auth-tab.active {
+  background: #4a90a4;
+  color: #fff;
+  border-color: #4a90a4;
+  font-weight: 600;
+}
+
+.simple-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #444;
+}
+
+.form-group input,
+.form-group select {
+  padding: 8px 10px;
+  border: 1px solid #c8dce4;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  background-color: #fafcfd;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #4a90a4;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.form-note {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  color: #888;
+  text-align: center;
+}
+
+@media (max-width: 500px) {
+  .form-card {
+    padding: 16px 12px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
